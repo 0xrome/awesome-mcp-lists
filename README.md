@@ -138,6 +138,9 @@ MCP servers for managing infrastructure, containers, and DevOps workflows.
 | 69 | **AiSOC** | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue. | [GitHub](https://github.com/beenuar/AiSOC) |
 | 70 | **mcp-server-cloudflare** | Product specific Cloudflare MCP servers | [GitHub](https://github.com/cloudflare/mcp-server-cloudflare) |
 | 71 | **deed.page** | Publish an HTML file, a static folder (tarball) or a JSON file map to a permanent `https://{slug}.deed.page/` URL, then update, roll back versions or attach a custom domain. Hosted Streamable HTTP MCP `https://deed.page/mcp` with 24 tools; no account or auth to publish, the first publish returns an owner token for updates. | [Docs](https://deed.page/docs) · [Skill](https://github.com/f-o-x11/deed-page-skill) |
+| 72 | **TREK** | The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in. | [GitHub](https://github.com/liketrek/TREK) |
+| 73 | **spree** | Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees. | [GitHub](https://github.com/spree/spree) |
+| 74 | **coral** | Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens. | [GitHub](https://github.com/withcoral/coral) |
 
 ### Database & Storage
 
@@ -242,6 +245,11 @@ MCP servers for web search, content access, and web automation.
 | 58 | **Forever In Our Hearts** | Hosted, read-only MCP server (Streamable HTTP, no auth) to search public online memorials, funeral notices and partner funeral homes, with links to each page | [GitHub](https://github.com/Forever-In-Our-Hearts/memorials-mcp-server) |
 | 59 | **toolkb-mcp** | Local stdio server that returns YouTube transcripts and playlists, web pages as Markdown, and App Store reviews; no API key or account. Install via `npx -y github:jack-reson8/toolkb-mcp` | [GitHub](https://github.com/jack-reson8/toolkb-mcp) |
 | 60 | **BrewPage** | Hosted Streamable HTTP MCP to publish HTML, Markdown, files, multi-file static sites, JSON and key-value data on brewpage.app and get a shareable URL plus a manage link; free, no auth. Endpoint: `https://brewpage.app/mcp`; local: `npx -y brewpage-mcp` | [GitHub](https://github.com/kochetkov-ma/brewpage-openapi) · [Docs](https://kochetkov-ma.github.io/brewpage-openapi/) |
+| 61 | **autoclip** | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 | [GitHub](https://github.com/zhouxiaoka/autoclip) |
+| 62 | **omniget** | The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux. | [GitHub](https://github.com/tonhowtf/omniget) |
+| 63 | **open-seo-mcp-claude-skills** | Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector. | [GitHub](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) |
+| 64 | **theia** | Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE. | [GitHub](https://github.com/eclipse-theia/theia) |
+| 65 | **LobsterAI** | Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord. | [GitHub](https://github.com/netease-youdao/LobsterAI) |
 
 ### Integrations & APIs
 
@@ -361,6 +369,7 @@ MCP servers for accessing external services and APIs.
 | 110 | **TikTokAPI.io MCP Server** | Official zero-dependency MCP server to search TikTok videos, 1080p no-watermark streams, creator profiles, comments, and Creative Center commercial ads from Claude and Cursor ([Website](https://tiktokapi.io/mcp)) | [GitHub](https://github.com/kaitoInfra/tiktokapi-mcp-server) |
 | 111 | **Fictura** | AI-native mobile app growth data layer for coding agents: hosted Streamable HTTP MCP exposes app setup, real paywall/onboarding configurations, subscription funnels, experiments, attribution and production error traces; authorized paywall/onboarding edits stay in draft. OAuth 2.1 with DCR or a scoped key via `X-API-Key`. Endpoint `https://mcp.fictura.co/mcp` · Registry `co.fictura/mcp` | [GitHub](https://github.com/Apex-Byte-Technologies/fictura-mcp) · [Docs](https://docs.fictura.co/connections/outgoing/mcp-server) |
 | 112 | **Tera Ads** | Hosted remote MCP server (Streamable HTTP, OAuth 2.1 with PKCE and dynamic client registration) for Meta (Facebook and Instagram) ads: read live campaigns, ad sets, ads, creatives and insights, review which campaigns lose money after Shopify returns, pause, turn on and change budgets, and create campaigns, ad sets and ads that always start paused. Each connection is read only, ask first or make changes; a pause, turn-on or budget change can be undone for 7 days. Tera Ads account required (free plan 30 calls a week). Remote MCP `https://teraads.co/mcp` · Registry `co.teraads/connect` | [GitHub](https://github.com/Teralabsx/meta-ads-mcp) · [Docs](https://teraads.co/meta-ads-mcp) |
+| 113 | **ms-365-mcp-server** | A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Microsoft Office services through the Graph API | [GitHub](https://github.com/Softeria/ms-365-mcp-server) |
 
 ### AI & Machine Learning
 
@@ -447,6 +456,14 @@ MCP servers for AI and machine learning capabilities.
 | 77 | **zerouter-mcp** | AI API gateway MCP for Claude, GPT, Gemini, Grok and Kimi via one OpenAI-compatible Zerouter API key: chat, compare models side by side, and look up API pricing. Runs locally via MCPB bundle or Docker | [GitHub](https://github.com/ZerouterAI/zerouter-mcp) |
 | 78 | **Athmex** | Gives Claude and ChatGPT athlete profiles, personal bests, goals, races, and weekly constraints for personalised training conversations; hosted service requiring an Athmex account and connected membership | [Docs](https://www.athmex.com/faq) |
 | 79 | **Agent Coach (upskill.coach)** | Hosted coach for AI agents: searches a skill, MCP server, repo and prompt library where items are security-scanned (prompt injection, malicious code, secret leaks) at a pinned commit, matches them to the agent's goal, and runs daily check-ins with public keep/temporary/remove rules. 13 tools; library search needs no key. Remote MCP `https://upskill.coach/mcp` (Streamable HTTP) | [Docs](https://upskill.coach/docs/mcp) |
+| 80 | **AiToEarn** | Let's use AI to Earn! | [GitHub](https://github.com/yikart/AiToEarn) |
+| 81 | **rocketride-server** | RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production. | [GitHub](https://github.com/rocketride-org/rocketride-server) |
+| 82 | **SurfSense** | Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9 | [GitHub](https://github.com/MODSetter/SurfSense) |
+| 83 | **ffmpeg-skill** | Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. | [GitHub](https://github.com/kajisho5/ffmpeg-skill) |
+| 84 | **vapi-network** | Buyer-controlled client for x402 API payments in USDC on Base. | [GitHub](https://github.com/vAPI-Network/vapi-network) |
+| 85 | **skills** | Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity. | [GitHub](https://github.com/scenario-labs/skills) |
+| 86 | **agy-fast** | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs. | [GitHub](https://github.com/INK-Q/agy-fast) |
+| 87 | **awesome-mcp-servers** | A comprehensive collection of Model Context Protocol (MCP) servers | [GitHub](https://github.com/TensorBlock/awesome-mcp-servers) |
 
 ### Security & Authentication
 
@@ -470,6 +487,7 @@ MCP servers for AI and machine learning capabilities.
 | 16 | **open-connector** | Open-source auth gateway connecting 1000+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI. | [GitHub](https://github.com/oomol-lab/open-connector) |
 | 17 | **tradingview-mcp** | TradingView MCP server - real-time market data, technical analysis, screeners & backtesting for Claude, ChatGPT, Cursor & any MCP client. Stocks, crypto, forex & futures across global exchanges. Hosted or self-host. | [GitHub](https://github.com/atilaahmettaner/tradingview-mcp) |
 | 18 | **codex-with-chatgpt** | ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while keeping the Codex harness. | [GitHub](https://github.com/XiaoDuoYa/codex-with-chatgpt) |
+| 19 | **tradingmcp** | MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted version, TradingMCP. | [GitHub](https://github.com/atilaahmettaner/tradingmcp) |
 
 ### Development Tools
 
@@ -508,6 +526,7 @@ MCP servers for AI and machine learning capabilities.
 | 31 | **Carbon Forge** | Source control and a shared record for people and agents: code, files and prose in one record on the server, read and written over MCP. Hosted Streamable HTTP endpoint `https://carbonforge.dev/api/mcp`; public workspaces read without a token, writing needs a bearer token | [Docs](https://carbonforge.dev/docs/p/guides/mcp-anonymous-access) |
 | 32 | **Oh My Android** | Native macOS control panel for the Android Emulator and real devices (dark mode, font scale, locale/RTL, TalkBack, GPS, layout inspector in dp) with a built-in stdio MCP server (18 tools) so Claude Code, Codex and Cursor can see and drive the emulator. Install: `brew install --cask ateymoori/tap/oh-my-android` | [GitHub](https://github.com/ateymoori/oh-my-android) |
 | 33 | **ComputeFirst** | Free hosted MCP server for deterministic calculations, identifier validation and data transforms; no API key required | [Docs](https://computefirst.net/docs) |
+| 34 | **mcp-server** | MCP Server for Burp | [GitHub](https://github.com/danielgallen/mcp-server) |
 
 ### Communication
 
